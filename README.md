@@ -33,7 +33,7 @@ S obzirom na to da OpenAI direktno ne podržava PDF datoteke na "Vision" način 
 1. **Drive OCR:** Ako je datoteka PDF, GAS je privremeno kopira i otvara kao "Google Doc" (što forsira Googleov interni OCR).
 2. **Ekstrakcija Teksta:** GAS čita čisti tekst iz tog dokumenta.
 3. **AI Vision:** Ako je datoteka slika (JPEG/PNG), šalje se direktno OpenAI-ju kao slika.
-4. **Finalna Analiza:** OpenAI GPT-4o-mini prima ili tekst ili sliku te vraća strukturirani JSON objekt s knjigovodstvenim podacima.
+4. **Finalna Analiza:** OpenAI GPT-6 Luna prima ili tekst ili sliku te vraća strukturirani JSON objekt s knjigovodstvenim podacima.
 
 ---
 
